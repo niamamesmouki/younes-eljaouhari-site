@@ -351,8 +351,9 @@ function yej_setup_run( $reset = false ) {
 	$langs = yej_setup_langs();
 
 	// Permaliens : /fr/articles/mon-article/.
+	global $wp_rewrite;
 	if ( '/articles/%postname%/' !== get_option( 'permalink_structure' ) ) {
-		update_option( 'permalink_structure', '/articles/%postname%/' );
+		$wp_rewrite->set_permalink_structure( '/articles/%postname%/' );
 		$log[] = 'Permaliens configurés (/articles/nom-de-l-article/).';
 	}
 	update_option( 'blogname', 'Younes El Jaouhari' );
@@ -507,6 +508,7 @@ function yej_setup_run( $reset = false ) {
 	$pages     = yej_content_pages();
 	$composed  = array( 'home', 'about', 'expertise', 'method', 'resources', 'contact' );
 	$page_ids  = get_option( 'yej_pages', array() );
+	$wp_rewrite->init(); // Liens des pages calculés avec les permaliens définitifs.
 	$map_before = get_option( 'yej_setup_map', array() );
 	foreach ( $pages as $role => $p ) {
 		$ids = array();
