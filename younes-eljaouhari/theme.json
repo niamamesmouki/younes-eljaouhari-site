@@ -1,0 +1,53 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"settings": {
+		"appearanceTools": true,
+		"color": {
+			"defaultPalette": false,
+			"defaultGradients": false,
+			"custom": true,
+			"palette": [
+				{ "slug": "navy", "name": "Bleu nuit", "color": "#0E1A2E" },
+				{ "slug": "ivory", "name": "Ivoire", "color": "#F7F3EA" },
+				{ "slug": "beige", "name": "Beige chaud", "color": "#D9C3A0" },
+				{ "slug": "teal", "name": "Vert-bleu EPANWE", "color": "#2A8D84" },
+				{ "slug": "lime", "name": "Vert fluo (accent)", "color": "#C8F23C" },
+				{ "slug": "ink", "name": "Texte principal", "color": "#202A35" },
+				{ "slug": "white", "name": "Blanc", "color": "#FFFFFF" }
+			]
+		},
+		"layout": { "contentSize": "760px", "wideSize": "1240px" },
+		"spacing": {
+			"units": [ "px", "rem", "%", "vw" ],
+			"spacingSizes": [
+				{ "slug": "20", "name": "XS", "size": "0.75rem" },
+				{ "slug": "30", "name": "S", "size": "1.25rem" },
+				{ "slug": "40", "name": "M", "size": "2rem" },
+				{ "slug": "50", "name": "L", "size": "clamp(2.5rem, 5vw, 4rem)" },
+				{ "slug": "60", "name": "XL", "size": "clamp(3.5rem, 8vw, 7rem)" }
+			]
+		},
+		"typography": {
+			"defaultFontSizes": false,
+			"customFontSize": true,
+			"fluid": true,
+			"fontSizes": [
+				{ "slug": "small", "name": "Petit", "size": "0.875rem" },
+				{ "slug": "medium", "name": "Normal", "size": "1.0625rem" },
+				{ "slug": "large", "name": "Grand", "size": "1.375rem", "fluid": { "min": "1.2rem", "max": "1.375rem" } },
+				{ "slug": "x-large", "name": "Très grand", "size": "2.25rem", "fluid": { "min": "1.75rem", "max": "2.25rem" } },
+				{ "slug": "xx-large", "name": "Titre", "size": "3.5rem", "fluid": { "min": "2.4rem", "max": "3.5rem" } }
+			],
+			"fontFamilies": [
+				{ "slug": "heading", "name": "Titres (Inter)", "fontFamily": "var(--yej-font-heading)" },
+				{ "slug": "body", "name": "Textes (Inter)", "fontFamily": "var(--yej-font-body)" },
+				{ "slug": "serif", "name": "Éditoriale (Source Serif)", "fontFamily": "var(--yej-font-quote)" }
+			]
+		}
+	},
+	"styles": {
+		"color": { "background": "var:preset|color|ivory", "text": "var:preset|color|ink" },
+		"typography": { "fontFamily": "var(--yej-font-body)", "fontSize": "var:preset|font-size|medium", "lineHeight": "1.65" }
+	}
+}

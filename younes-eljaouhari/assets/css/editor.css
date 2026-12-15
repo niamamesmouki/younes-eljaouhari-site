@@ -1,0 +1,4 @@
+/* Ajustements éditeur */
+.editor-styles-wrapper { background: var(--wp--preset--color--ivory); }
+.editor-styles-wrapper .yej-reveal { opacity: 1 !important; transform: none !important; }
+.yej-editor-block .yej-form button { pointer-events: none; }

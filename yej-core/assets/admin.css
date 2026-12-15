@@ -1,0 +1,71 @@
+/* Administration — charte sobre */
+.yej-wrap { max-width: 1400px; }
+.yej-card { background: #fff; border: 1px solid #dcdcde; border-radius: 10px; padding: 18px 22px; margin: 16px 0; }
+.yej-card h2 { margin-top: 0; font-size: 15px; }
+.yej-card--danger { border-color: #f0b6b6; }
+.yej-help { margin: 12px 0; }
+.yej-i18n { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.yej-i18n__col { position: relative; }
+.yej-i18n__flag { display: inline-block; font: 600 11px/1 system-ui; letter-spacing: .08em; background: #0E1A2E; color: #F7F3EA; padding: 3px 6px; border-radius: 4px; margin-bottom: 4px; }
+.yej-i18n textarea, .yej-i18n input[type=text], .yej-i18n input[type=url] { width: 100%; }
+@media (max-width: 900px) { .yej-i18n { grid-template-columns: 1fr; } }
+.yej-fields .yej-field { margin: 0 0 14px; }
+.yej-fields label strong { display: block; margin-bottom: 4px; }
+.yej-check { margin-right: 14px; }
+.yej-media__thumb { max-height: 60px; vertical-align: middle; border-radius: 4px; }
+.yej-icon-preview svg { width: 22px; height: 22px; vertical-align: middle; margin-left: 8px; color: #2A8D84; }
+.yej-counter { display: block; color: #646970; font-size: 12px; margin-top: 2px; }
+.yej-counter.is-over { color: #b32d2e; }
+.yej-badge { display: inline-block; padding: 2px 8px; border-radius: 999px; background: #f0f0f1; font-size: 12px; }
+.yej-badge--ok { background: #e3f4ef; color: #13574f; }
+.yej-badge--warn { background: #fcf0e3; color: #8a4b00; }
+.yej-badge--info { background: #e8f0fb; color: #1d4b8f; }
+.yej-status { display: inline-block; padding: 2px 9px; border-radius: 999px; background: #eef1f5; font-size: 12px; font-weight: 500; vertical-align: middle; }
+.yej-status--nouveau { background: #e8f0fb; color: #1d4b8f; }
+.yej-status--qualifie, .yej-status--rdv, .yej-status--proposition { background: #fff4d6; color: #6b5200; }
+.yej-status--gagne { background: #e3f4ef; color: #13574f; }
+.yej-status--perdu { background: #f6e3e3; color: #8a1f1f; }
+.yej-filters { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 14px 0; padding: 12px; background: #fff; border: 1px solid #dcdcde; border-radius: 10px; }
+.yej-count { margin: 6px 0; }
+.yej-contact { display: grid; grid-template-columns: minmax(0, 2fr) minmax(280px, 1fr); gap: 20px; align-items: start; }
+@media (max-width: 1100px) { .yej-contact { grid-template-columns: 1fr; } }
+.yej-form-compact th { width: 170px; padding: 8px 10px 8px 0; }
+.yej-form-compact td { padding: 6px 10px; }
+.yej-history { list-style: none; margin: 0; padding: 0; }
+.yej-history__item { border-left: 3px solid #dcdcde; padding: 6px 0 10px 14px; margin: 0 0 8px; }
+.yej-history__item--contact_form { border-color: #2A8D84; }
+.yej-history__item--lead_magnet { border-color: #C8A55A; }
+.yej-history__item--note { border-color: #0E1A2E; }
+.yej-history__msg { background: #f6f7f7; padding: 10px 12px; border-radius: 6px; white-space: normal; }
+.yej-dl { margin: 0; }
+.yej-dl li { display: flex; gap: 10px; justify-content: space-between; border-bottom: 1px solid #f0f0f1; padding: 6px 0; }
+.yej-dl li span:first-child { color: #646970; }
+.yej-emails li { padding: 6px 0; border-bottom: 1px solid #f0f0f1; }
+.yej-mail-status { display: inline-block; padding: 1px 7px; border-radius: 4px; font-size: 11px; background: #f0f0f1; }
+.yej-mail-status--sent { background: #e3f4ef; color: #13574f; }
+.yej-mail-status--retry, .yej-mail-status--pending { background: #fff4d6; color: #6b5200; }
+.yej-mail-status--failed, .yej-mail-status--invalid { background: #f6e3e3; color: #8a1f1f; }
+.yej-pipeline { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(220px, 1fr); gap: 12px; overflow-x: auto; padding-bottom: 12px; }
+.yej-pipeline__col { background: #f6f7f7; border-radius: 10px; padding: 10px; min-height: 200px; }
+.yej-pipeline__col h2 { font-size: 13px; margin: 4px 4px 10px; display: flex; justify-content: space-between; }
+.yej-pipeline__card { background: #fff; border: 1px solid #dcdcde; border-radius: 8px; padding: 10px; margin-bottom: 8px; font-size: 13px; }
+.yej-pipeline__card select { margin-top: 6px; width: 100%; }
+.yej-kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin: 16px 0; }
+.yej-kpi { background: #0E1A2E; color: #F7F3EA; border-radius: 10px; padding: 16px; }
+.yej-kpi strong { display: block; font-size: 28px; line-height: 1.1; font-weight: 600; }
+.yej-kpi span { font-size: 12px; opacity: .85; }
+.yej-kpis--small .yej-kpi { padding: 10px 12px; }
+.yej-kpis--small .yej-kpi strong { font-size: 22px; }
+.yej-grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 0 16px; }
+@media (max-width: 1100px) { .yej-grid-2 { grid-template-columns: 1fr; } }
+.yej-bars { width: 100%; border-collapse: collapse; }
+.yej-bars th { text-align: left; font-weight: 400; width: 45%; padding: 6px 8px 6px 0; vertical-align: middle; }
+.yej-bars td { padding: 6px 0; vertical-align: middle; }
+.yej-bar { display: block; height: 10px; min-width: 2px; background: #2A8D84; border-radius: 0 4px 4px 0; }
+.yej-bars__v { width: 60px; text-align: right; font-variant-numeric: tabular-nums; color: #1d2327; }
+.yej-alert-line { background: #fff4d6; padding: 8px 10px; border-radius: 6px; }
+.yej-test-email__result.is-error { color: #b32d2e; }
+.yej-test-email__result { margin-left: 8px; }
+.yej-empty { padding: 16px; border: 1px dashed #c3c4c7; border-radius: 8px; color: #646970; text-align: center; }
+.yej-editor-label { font: 600 11px/1 system-ui; text-transform: uppercase; letter-spacing: .08em; color: #2A8D84; margin: 0 0 8px; }
+.yej-setup-steps li { margin-bottom: 6px; }
