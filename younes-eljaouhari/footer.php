@@ -31,25 +31,6 @@ $yej_lang = yej_lang();
 			);
 			?>
 		</nav>
-		<div class="yej-footer__col">
-			<p class="yej-footer__title"><?php echo esc_html( yej_t( 'contact_details' ) ); ?></p>
-			<?php
-			if ( function_exists( 'yej_block_contact_info' ) ) {
-				$yej_email = yej_opt( 'email' );
-				$yej_phone = yej_opt( 'phone' );
-				echo '<ul class="yej-footer__list">';
-				if ( $yej_email ) {
-					echo '<li><a href="mailto:' . esc_attr( antispambot( $yej_email ) ) . '">' . esc_html( antispambot( $yej_email ) ) . '</a></li>';
-				}
-				if ( $yej_phone ) {
-					echo '<li><a href="tel:' . esc_attr( preg_replace( '/[^0-9+]/', '', $yej_phone ) ) . '">' . esc_html( $yej_phone ) . '</a></li>';
-				}
-				echo '<li>' . esc_html( yej_opt( 'location' ) ) . '</li>';
-				echo '</ul>';
-			}
-			?>
-			<a class="yej-btn yej-btn--outline-light yej-btn--sm" href="<?php echo esc_url( yejt_cta_url() ); ?>"><?php echo esc_html( yej_opt( 'cta_label' ) ); ?></a>
-		</div>
 		<nav class="yej-footer__col" aria-label="<?php echo esc_attr( yej_t( 'legal' ) ); ?>">
 			<p class="yej-footer__title"><?php echo esc_html( yej_t( 'legal' ) ); ?></p>
 			<?php

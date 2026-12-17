@@ -482,7 +482,7 @@ a.yej-lang__item:hover { color: #fff; }
 
 /* ---------- Pied de page ---------- */
 .yej-footer { background: #091322; background: color-mix(in srgb, var(--navy) 82%, #000); color: rgba(247, 243, 234, .78); padding-top: clamp(3.5rem, 7vw, 5.5rem); font-size: .95rem; }
-.yej-footer__grid { display: grid; grid-template-columns: 1.6fr 1fr 1.1fr 1fr; gap: clamp(2rem, 4vw, 3.5rem); padding-bottom: 3.5rem; }
+.yej-footer__grid { display: grid; grid-template-columns: 1.6fr 1fr 1fr; gap: clamp(2rem, 4vw, 3.5rem); padding-bottom: 3.5rem; }
 .yej-footer__text { margin-top: 1.25rem; max-width: 30em; }
 .yej-footer__sig { font-family: var(--yej-font-quote); font-style: italic; color: var(--beige); font-size: 1.05rem; max-width: 26em; }
 .yej-footer__title { font-size: .72rem; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; color: var(--beige); margin-bottom: 1.1rem; }
