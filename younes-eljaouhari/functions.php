@@ -5,7 +5,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'YEJT_VERSION', '1.0.0' );
+define( 'YEJT_VERSION', '1.0.0.1' );
 
 /* Compatibilité si l'extension YEJ Core est désactivée. */
 if ( ! function_exists( 'yej_opt' ) ) {
