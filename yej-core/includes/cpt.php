@@ -140,6 +140,7 @@ function yej_meta_fields( $post_type ) {
 					'_yej_benefits_title' => array( 'type' => 'text', 'label' => 'Titre de la section bénéfices', 'placeholder' => 'Ce que vous découvrirez' ),
 					'_yej_benefits'    => array( 'type' => 'lines', 'label' => 'Bénéfices (un par ligne)' ),
 					'_yej_author_text' => array( 'type' => 'textarea', 'label' => 'Présentation de l’auteur (vide = biographie courte des réglages)' ),
+					'_yej_author_photo' => array( 'type' => 'media', 'label' => 'Photo de l’auteur (vide = photographie principale des réglages)', 'library' => 'image' ),
 				),
 				'Fichier'           => array(
 					'_yej_pdf_id'      => array( 'type' => 'media', 'label' => 'Fichier PDF envoyé (remplaçable à tout moment)', 'library' => 'application/pdf' ),

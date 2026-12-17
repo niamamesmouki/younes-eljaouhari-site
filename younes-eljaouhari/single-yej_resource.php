@@ -64,9 +64,12 @@ while ( have_posts() ) :
 			<div class="yej-lm__author">
 				<p class="yej-eyebrow"><?php echo esc_html( yej_t( 'author' ) ); ?></p>
 				<?php
-				$yej_portrait = (int) yej_opt( 'portrait_id' );
+				$yej_portrait = (int) get_post_meta( $yej_id, '_yej_author_photo', true );
+				if ( ! $yej_portrait || ! wp_attachment_is_image( $yej_portrait ) ) {
+					$yej_portrait = (int) yej_opt( 'portrait_id' );
+				}
 				if ( $yej_portrait ) {
-					echo wp_get_attachment_image( $yej_portrait, 'yej-portrait', false, array( 'class' => 'yej-lm__photo', 'loading' => 'lazy' ) );
+					echo wp_get_attachment_image( $yej_portrait, 'yej-portrait', false, array( 'class' => 'yej-lm__photo', 'loading' => 'lazy', 'alt' => yej_opt( 'person_name' ) ) );
 				}
 				?>
 				<p class="yej-lm__name"><?php echo esc_html( yej_opt( 'person_name' ) ); ?></p>
